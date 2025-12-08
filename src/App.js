@@ -129,7 +129,7 @@ export default function Portfolio() {
               with modern technologies. Transforming ideas into reality, one line of code at a time.
             </p>
             <div className="flex justify-center gap-4 mb-10">
-              <a href="https://github.com/manojasomarathna" target="_blank" rel="noopener noreferrer" 
+              <a href="https://github.com/manojamsomarathna" target="_blank" rel="noopener noreferrer" 
                  className="p-4 bg-slate-800/70 rounded-full hover:bg-blue-600 transition-all transform hover:scale-110 shadow-lg hover:shadow-blue-500/50">
                 <Github size={24} />
               </a>
@@ -137,7 +137,7 @@ export default function Portfolio() {
                  className="p-4 bg-slate-800/70 rounded-full hover:bg-blue-600 transition-all transform hover:scale-110 shadow-lg hover:shadow-blue-500/50">
                 <Linkedin size={24} />
               </a>
-              <a href="mailto:manojasomarathna@gmail.com"
+              <a href="mailto:manojamsomarathna@gmail.com"
                  className="p-4 bg-slate-800/70 rounded-full hover:bg-blue-600 transition-all transform hover:scale-110 shadow-lg hover:shadow-blue-500/50">
                 <Mail size={24} />
               </a>
@@ -301,7 +301,7 @@ export default function Portfolio() {
             I'm always interested in hearing about new opportunities and projects.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
-            <a href="mailto:manojasomarathna@gmail.com" 
+            <a href="mailto:manojamsomarathna@gmail.com" 
                className="flex items-center gap-3 bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-lg transition-all transform hover:scale-105 shadow-lg hover:shadow-blue-500/50">
               <Mail size={20} />
               Email Me
