@@ -1,70 +1,78 @@
-# Getting Started with Create React App
+# Manoja Somarathna – Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This repository contains my personal portfolio website built using **React** and **Tailwind CSS**.  
+The portfolio showcases my projects, technical skills, education, certifications, and contact information in a modern and responsive design.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌐 Live Demo
+🔗 **Portfolio Website:** https://portfolio-website-mpow.vercel.app/ 
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📌 About the Project
+This portfolio was developed to present my profile as a **Full Stack Developer** and **Internship Candidate**.  
+It highlights real-world projects, technical expertise, and my learning journey in software engineering.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Key highlights:
+- Responsive and modern UI
+- Smooth navigation with section-based scrolling
+- Clean component-based architecture using React
+- Styled using Tailwind CSS
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Technologies Used
+- **Frontend:** React.js, JavaScript, HTML5, CSS3  
+- **Styling:** Tailwind CSS  
+- **Icons:** lucide-react  
+- **Version Control:** Git & GitHub  
+- **Deployment:** Vercel  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Featured Projects
+Some of the projects showcased in this portfolio include:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **PlanMyTrip – AI Travel Planning App**  
+  Android application with AI-driven travel recommendations and budget planning.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Clinic Management System**  
+  A complete system for managing clinic operations, appointments, and patient records.
 
-### `npm run eject`
+- **ERP System**  
+  Web-based ERP solution with customer, item, and invoice management.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **WorkNest – Service Booking App**  
+  A service booking platform connecting users with local service providers.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 💻 Technical Skills
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React.js, Angular, Bootstrap, Tailwind CSS  
+- **Backend:** Node.js, Java, Spring Boot, Express.js  
+- **Databases:** MySQL, MongoDB, Firebase  
+- **Tools & Cloud:** Git, GitHub, Postman, AWS EC2, Google Cloud, REST APIs  
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🎓 Education & Certifications
+- **BSc (Hons) in Computing (Software Engineering)** – NIBM  
+- **HND in Software Engineering** – NIBM  
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+**Certifications:**
+- Oracle Cloud Infrastructure 2025 – AI Foundations Associate  
+- Database Foundations – Oracle Academy  
+- Basics and Structure of Java Programming – Alison  
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 📫 Contact
+- **Email:** manojasomarathna@gmail.com  
+- **LinkedIn:** https://www.linkedin.com/in/manoja-m-somarathna-8018aa25a/  
+- **GitHub:** https://github.com/manojasomarathna  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+> This portfolio reflects my passion for building scalable and user-friendly applications.  
+> I am eager to learn, grow, and contribute as a software engineering intern.
