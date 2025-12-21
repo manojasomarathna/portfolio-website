@@ -68,7 +68,7 @@ Some of the projects showcased in this portfolio include:
 ---
 
 ## 📫 Contact
-- **Email:** manojasomarathna@gmail.com  
+- **Email:** manojamsomarathna@gmail.com  
 - **LinkedIn:** https://www.linkedin.com/in/manoja-m-somarathna-8018aa25a/  
 - **GitHub:** https://github.com/manojasomarathna  
 
